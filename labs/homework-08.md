@@ -64,4 +64,4 @@ Answer each in 4 to 6 sentences, in your own words. These are written like Solut
 
 ---
 
-Previous: [Lab 22](lab-22-database-in-a-private-subnet.md) · [All labs](../README.md)
+Previous: [Lab 22](lab-22-database-in-a-private-subnet.md) · Next session: [Lab 23](lab-23-terraform-first-steps.md) · [All labs](../README.md)

@@ -5,6 +5,7 @@ Starter project and lab instructions for the DevOps course, from **Session 4** o
 - **Session 4:** shop-app gets a robot. Every push and pull request is tested, and every merge to `main` publishes a web page.
 - **Session 5:** the robot gets stricter: test coverage, Ruff, security scans and a quality gate.
 - **Sessions 6 to 8:** shop-app moves to AWS: storage, servers, a load balancer, Auto Scaling, its own network and a managed database.
+- **Session 9:** infrastructure as code. Everything we clicked, written in Terraform: build it with one command, change it safely, delete it with another.
 
 ## Which repository do I work in?
 
@@ -74,6 +75,15 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | [Lab 22](labs/lab-22-database-in-a-private-subnet.md) | A database in a private subnet | 35 minutes |
 | [Homework 8](labs/homework-08.md) | The network as code, and five design questions | about 3 hours |
 
+### Session 9: Terraform and OpenTofu fundamentals
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 23](labs/lab-23-terraform-first-steps.md) | Terraform in CloudShell: init, plan, apply, destroy | 30 minutes |
+| [Lab 24](labs/lab-24-a-web-server-as-code.md) | A web server as code: variables, data sources, outputs | 40 minutes |
+| [Lab 25](labs/lab-25-change-drift-and-destroy.md) | Change, drift and destroy | 35 minutes |
+| [Homework 9](labs/homework-09.md) | The Lab 21 network in Terraform, and reading a plan | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -81,6 +91,7 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 - **Never put a real password or token in a workflow file.** Secrets live in GitHub settings, not in Git.
 - **AWS: never share your password, and never create access keys.** Use the console and CloudShell.
 - **AWS: clean up after every lab.** A forgotten server or load balancer costs money every hour.
+- **Terraform: never push `terraform.tfstate` or the `.terraform/` folder to GitHub.** The state holds IDs and secrets in plain text.
 
 ## What is in this repository
 
@@ -89,8 +100,9 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 22 and Homeworks 4 to 8 |
+| `labs/` | The instructions for Labs 7 to 25 and Homeworks 4 to 9 |
+| `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, and Session 8 has 49 to 56.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, and Session 9 has 57 to 65.

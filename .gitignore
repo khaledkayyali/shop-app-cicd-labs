@@ -9,3 +9,9 @@ __pycache__/
 .coverage
 coverage.md
 coverage.xml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
