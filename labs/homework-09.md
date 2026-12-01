@@ -135,4 +135,4 @@ Then `tofu apply`, check the Resource map, and `tofu destroy`. Submit the output
 
 ---
 
-Previous: [Lab 25](lab-25-change-drift-and-destroy.md) · [All labs](../README.md)
+Previous: [Lab 25](lab-25-change-drift-and-destroy.md) · Next session: [Lab 26](lab-26-loops-and-expressions.md) · [All labs](../README.md)

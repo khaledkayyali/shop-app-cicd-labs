@@ -6,6 +6,7 @@ Starter project and lab instructions for the DevOps course, from **Session 4** o
 - **Session 5:** the robot gets stricter: test coverage, Ruff, security scans and a quality gate.
 - **Sessions 6 to 8:** shop-app moves to AWS: storage, servers, a load balancer, Auto Scaling, its own network and a managed database.
 - **Session 9:** infrastructure as code. Everything we clicked, written in Terraform: build it with one command, change it safely, delete it with another.
+- **Sessions 10 and 11:** Terraform the way teams use it: loops, modules, a pipeline that checks every change, state in S3 with a lock, importing what was built by hand, and a first look at modern app architecture.
 
 ## Which repository do I work in?
 
@@ -84,6 +85,24 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | [Lab 25](labs/lab-25-change-drift-and-destroy.md) | Change, drift and destroy | 35 minutes |
 | [Homework 9](labs/homework-09.md) | The Lab 21 network in Terraform, and reading a plan | about 3 hours |
 
+### Session 10: Terraform modules and automation
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 26](labs/lab-26-loops-and-expressions.md) | Loops and expressions: for_each, count, for, cidrsubnet | 35 minutes |
+| [Lab 27](labs/lab-27-your-first-module.md) | Your first module: a network and a web tier from two modules | 45 minutes |
+| [Lab 28](labs/lab-28-terraform-in-a-pipeline.md) | Terraform in a pipeline: GitHub Actions checks every pull request | 35 minutes |
+| [Homework 10](labs/homework-10.md) | Two environments from one set of modules | about 3 hours |
+
+### Session 11: IaC collaboration, reuse and modern architecture
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 29](labs/lab-29-remote-state-and-locking.md) | Remote state in S3, locking, versions | 35 minutes |
+| [Lab 30](labs/lab-30-stacks-that-share-outputs.md) | Two stacks that share outputs, and a workspace | 35 minutes |
+| [Lab 31](labs/lab-31-import-what-was-clicked.md) | Import what was built by hand, rename with moved | 30 minutes |
+| [Homework 11](labs/homework-11.md) | A versioned module, a team runbook, modern app architecture | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -100,9 +119,9 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 25 and Homeworks 4 to 9 |
+| `labs/` | The instructions for Labs 7 to 31 and Homeworks 4 to 11 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, and Session 9 has 57 to 65.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, and Session 11 has 75 to 83.
