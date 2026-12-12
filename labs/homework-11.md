@@ -130,4 +130,4 @@ The last command must print `[]`. Your GitHub repository stays: it holds no secr
 
 ---
 
-Previous: [Lab 31](lab-31-import-what-was-clicked.md) · [All labs](../README.md)
+Previous: [Lab 31](lab-31-import-what-was-clicked.md) · Next session: [Lab 32](lab-32-your-first-containers.md) · [All labs](../README.md)

@@ -7,6 +7,7 @@ Starter project and lab instructions for the DevOps course, from **Session 4** o
 - **Sessions 6 to 8:** shop-app moves to AWS: storage, servers, a load balancer, Auto Scaling, its own network and a managed database.
 - **Session 9:** infrastructure as code. Everything we clicked, written in Terraform: build it with one command, change it safely, delete it with another.
 - **Sessions 10 and 11:** Terraform the way teams use it: loops, modules, a pipeline that checks every change, state in S3 with a lock, importing what was built by hand, and a first look at modern app architecture.
+- **Sessions 12 and 13:** Docker. shop-app becomes a web app in a container, travels through Docker Hub to a server on AWS, gets a database with Docker Compose, and ends as a small, fast and safe image.
 
 ## Which repository do I work in?
 
@@ -103,6 +104,26 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | [Lab 31](labs/lab-31-import-what-was-clicked.md) | Import what was built by hand, rename with moved | 30 minutes |
 | [Homework 11](labs/homework-11.md) | A versioned module, a team runbook, modern app architecture | about 3 hours |
 
+### Session 12: Docker basics: images, containers, Dockerfile
+
+Labs 32 to 37 run in **GitHub Codespaces** (free for personal accounts) on your own `shop-app` repository, with a free Docker Hub account. Only Lab 34 uses AWS.
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 32](labs/lab-32-your-first-containers.md) | Your first containers: run, ports, exec, a container forgets | 35 minutes |
+| [Lab 33](labs/lab-33-your-first-dockerfile.md) | Your first Dockerfile: shop-app as a web app in an image | 40 minutes |
+| [Lab 34](labs/lab-34-ship-it.md) | Ship it: Docker Hub, then the same image on EC2 | 35 minutes |
+| [Homework 12](labs/homework-12.md) | Versions, five broken containers, a robot that builds images | about 3 hours |
+
+### Session 13: Docker Compose and image optimization
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 35](labs/lab-35-volumes-and-networks.md) | Volumes and networks: data that survives, containers that find each other | 35 minutes |
+| [Lab 36](labs/lab-36-compose.md) | shop-app and MySQL with Docker Compose | 40 minutes |
+| [Lab 37](labs/lab-37-small-and-safe-images.md) | Small, fast and safe images: .dockerignore, slim, cache, non-root, scan | 35 minutes |
+| [Homework 13](labs/homework-13.md) | Three layers on one machine: a proxy, two apps, a database | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -111,6 +132,7 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 - **AWS: never share your password, and never create access keys.** Use the console and CloudShell.
 - **AWS: clean up after every lab.** A forgotten server or load balancer costs money every hour.
 - **Terraform: never push `terraform.tfstate` or the `.terraform/` folder to GitHub.** The state holds IDs and secrets in plain text.
+- **Docker: never put a password in a Dockerfile or in an image.** Passwords live in `.env` (ignored by Git and by `.dockerignore`); a Docker Hub token is used only with `docker login`.
 
 ## What is in this repository
 
@@ -119,9 +141,9 @@ Use the AWS user your instructor sent you, in region **Europe (Frankfurt) eu-cen
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 31 and Homeworks 4 to 11 |
+| `labs/` | The instructions for Labs 7 to 37 and Homeworks 4 to 13 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, and Session 11 has 75 to 83.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, and Session 13 has 93 to 101.
