@@ -119,6 +119,7 @@ Labs 32 to 37 run in **GitHub Codespaces** (free for personal accounts) on your 
 
 | Lab | Topic | Time in class |
 |---|---|---|
+| [Warm-up](labs/warmup-13-images-and-containers.md) | Review of Session 12: your own image, your own containers, three facts | 20 minutes |
 | [Lab 35](labs/lab-35-volumes-and-networks.md) | Volumes and networks: data that survives, containers that find each other | 35 minutes |
 | [Lab 36](labs/lab-36-compose.md) | shop-app and MySQL with Docker Compose | 40 minutes |
 | [Lab 37](labs/lab-37-small-and-safe-images.md) | Small, fast and safe images: .dockerignore, slim, cache, non-root, scan | 35 minutes |
