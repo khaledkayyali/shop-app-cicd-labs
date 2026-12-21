@@ -14,7 +14,7 @@ Backups contain your data and never go to GitHub:
 
 ```bash
 mkdir -p backups
-echo "backups/" >> .gitignore
+printf "\nbackups/\n" >> .gitignore
 ```
 
 Take the backup. The passwords are read **inside** the `db` container from its own environment, so you type none of them:
