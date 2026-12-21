@@ -169,4 +169,4 @@ Then stop (or delete) your codespace. Your code is safe on GitHub.
 
 ---
 
-Previous: [Lab 37](lab-37-small-and-safe-images.md) · [All labs](../README.md)
+Previous: [Lab 37](lab-37-small-and-safe-images.md) · Next session: [Lab 38](lab-38-a-new-service-behind-the-gateway.md) · [All labs](../README.md)

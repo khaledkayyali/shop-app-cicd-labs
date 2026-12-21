@@ -8,6 +8,7 @@ Starter project and lab instructions for the DevOps course, from **Session 4** o
 - **Session 9:** infrastructure as code. Everything we clicked, written in Terraform: build it with one command, change it safely, delete it with another.
 - **Sessions 10 and 11:** Terraform the way teams use it: loops, modules, a pipeline that checks every change, state in S3 with a lock, importing what was built by hand, and a first look at modern app architecture.
 - **Sessions 12 and 13:** Docker. shop-app becomes a web app in a container, travels through Docker Hub to a server on AWS, gets a database with Docker Compose, and ends as a small, fast and safe image.
+- **Session 14:** modernization. A new service behind a gateway, releases without downtime (blue/green, rollback, canary) and database changes that never break the running shop.
 
 ## Which repository do I work in?
 
@@ -125,6 +126,17 @@ Labs 32 to 37 run in **GitHub Codespaces** (free for personal accounts) on your 
 | [Lab 37](labs/lab-37-small-and-safe-images.md) | Small, fast and safe images: .dockerignore, slim, cache, non-root, scan | 35 minutes |
 | [Homework 13](labs/homework-13.md) | Three layers on one machine: a proxy, two apps, a database | about 3 hours |
 
+### Session 14: Application layers and modernization
+
+Labs 38 to 40 continue the Compose stack from Session 13 in **GitHub Codespaces**. No AWS.
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 38](labs/lab-38-a-new-service-behind-the-gateway.md) | A new service behind the gateway: strangler fig, path routing, a shop that survives a failed service | 35 minutes |
+| [Lab 39](labs/lab-39-release-without-downtime.md) | Release without downtime: restart vs blue/green, rollback in one second, a canary | 40 minutes |
+| [Lab 40](labs/lab-40-upgrade-the-data-safely.md) | Upgrade the data safely: backup and restore, expand and contract, a feature flag | 35 minutes |
+| [Homework 14](labs/homework-14.md) | A cache layer, a release robot and a modernization plan | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -142,9 +154,9 @@ Labs 32 to 37 run in **GitHub Codespaces** (free for personal accounts) on your 
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 37 and Homeworks 4 to 13 |
+| `labs/` | The instructions for Labs 7 to 40 and Homeworks 4 to 14 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, and Session 13 has 93 to 101.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, and Session 14 has 102 to 110.
