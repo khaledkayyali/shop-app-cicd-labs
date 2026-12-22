@@ -9,6 +9,7 @@ Starter project and lab instructions for the DevOps course, from **Session 4** o
 - **Sessions 10 and 11:** Terraform the way teams use it: loops, modules, a pipeline that checks every change, state in S3 with a lock, importing what was built by hand, and a first look at modern app architecture.
 - **Sessions 12 and 13:** Docker. shop-app becomes a web app in a container, travels through Docker Hub to a server on AWS, gets a database with Docker Compose, and ends as a small, fast and safe image.
 - **Session 14:** modernization. A new service behind a gateway, releases without downtime (blue/green, rollback, canary) and database changes that never break the running shop.
+- **Sessions 15 to 21:** Kubernetes. shop-app moves to a cluster: Pods and Deployments first, then networking, configuration, access control, workloads, troubleshooting and CKAD practice.
 
 ## Which repository do I work in?
 
@@ -137,6 +138,17 @@ Labs 38 to 40 continue the Compose stack from Session 13 in **GitHub Codespaces*
 | [Lab 40](labs/lab-40-upgrade-the-data-safely.md) | Upgrade the data safely: backup and restore, expand and contract, a feature flag | 35 minutes |
 | [Homework 14](labs/homework-14.md) | A cache layer, a release robot and a modernization plan | about 3 hours |
 
+### Session 15: Kubernetes fundamentals and architecture
+
+Labs 41 to 43 run a free 3-node **kind** cluster inside **GitHub Codespaces**. No AWS.
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 41](labs/lab-41-your-first-cluster.md) | Your first cluster: kind, nodes, the control plane, kubectl and kubeconfig | 35 minutes |
+| [Lab 42](labs/lab-42-shop-web-in-a-pod.md) | shop-web in a Pod: manifests, labels, logs, exec, port-forward, ImagePullBackOff | 40 minutes |
+| [Lab 43](labs/lab-43-desired-state.md) | Desired state: a Deployment that heals, scales, survives a drained node and rolls back | 35 minutes |
+| [Homework 15](labs/homework-15.md) | Two services in a namespace, four broken Pods and the API itself | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -154,9 +166,9 @@ Labs 38 to 40 continue the Compose stack from Session 13 in **GitHub Codespaces*
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 40 and Homeworks 4 to 14 |
+| `labs/` | The instructions for Labs 7 to 43 and Homeworks 4 to 15 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, and Session 14 has 102 to 110.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, Session 14 has 102 to 110, and Session 15 has 111 to 119.

@@ -202,4 +202,4 @@ At the end: `docker compose down` (without `-v`) and stop your codespace.
 
 ---
 
-Previous: [Lab 40](lab-40-upgrade-the-data-safely.md) · [All labs](../README.md)
+Previous: [Lab 40](lab-40-upgrade-the-data-safely.md) · Next session: [Lab 41](lab-41-your-first-cluster.md) · [All labs](../README.md)
