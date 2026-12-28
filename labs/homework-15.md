@@ -197,4 +197,4 @@ Push `k8s/namespace.yaml`, `k8s/reviews-deployment.yaml` and `k8s/web-deployment
 
 ---
 
-Previous: [Lab 43](lab-43-desired-state.md) · [All labs](../README.md)
+Previous: [Lab 43](lab-43-desired-state.md) · Next session: [Lab 44](lab-44-a-name-for-your-pods.md) · [All labs](../README.md)

@@ -149,6 +149,17 @@ Labs 41 to 43 run a free 3-node **kind** cluster inside **GitHub Codespaces**. N
 | [Lab 43](labs/lab-43-desired-state.md) | Desired state: a Deployment that heals, scales, survives a drained node and rolls back | 35 minutes |
 | [Homework 15](labs/homework-15.md) | Two services in a namespace, four broken Pods and the API itself | about 3 hours |
 
+### Session 16: Services, cluster DNS and Ingress
+
+Labs 44 to 46 use the same free **kind** cluster in **GitHub Codespaces**, created again with ports to the outside. No AWS.
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 44](labs/lab-44-a-name-for-your-pods.md) | A name for your Pods: Services, endpoints, cluster DNS, `port` and `targetPort` | 35 minutes |
+| [Lab 45](labs/lab-45-doors-into-the-cluster.md) | Doors into the cluster: NodePort, LoadBalancer, Helm, the Traefik gateway, a first Ingress | 40 minutes |
+| [Lab 46](labs/lab-46-one-door-many-services.md) | One door, many services: rules by path and host, and reading 404, 502 and 503 | 35 minutes |
+| [Homework 16](labs/homework-16.md) | Blue/green with one label, a staging shop and four broken roads | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -166,9 +177,9 @@ Labs 41 to 43 run a free 3-node **kind** cluster inside **GitHub Codespaces**. N
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 43 and Homeworks 4 to 15 |
+| `labs/` | The instructions for Labs 7 to 46 and Homeworks 4 to 16 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, Session 14 has 102 to 110, and Session 15 has 111 to 119.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, Session 14 has 102 to 110, Session 15 has 111 to 119, and Session 16 has 120 to 128.
