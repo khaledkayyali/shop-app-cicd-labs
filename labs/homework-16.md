@@ -237,4 +237,4 @@ Push your `k8s/` files (not `k8s/broken16/`). Then `kind delete cluster --name s
 
 ---
 
-Previous: [Lab 46](lab-46-one-door-many-services.md) · [All labs](../README.md)
+Previous: [Lab 46](lab-46-one-door-many-services.md) · Next session: [Lab 47](lab-47-settings-and-secrets.md) · [All labs](../README.md)

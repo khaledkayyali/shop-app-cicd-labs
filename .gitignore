@@ -15,3 +15,7 @@ coverage.xml
 *.tfstate
 *.tfstate.*
 crash.log
+
+# Kubernetes: private keys and database backups
+certs/
+backups/

@@ -160,6 +160,17 @@ Labs 44 to 46 use the same free **kind** cluster in **GitHub Codespaces**, creat
 | [Lab 46](labs/lab-46-one-door-many-services.md) | One door, many services: rules by path and host, and reading 404, 502 and 503 | 35 minutes |
 | [Homework 16](labs/homework-16.md) | Blue/green with one label, a staging shop and four broken roads | about 3 hours |
 
+### Session 17: Settings, secrets, storage, HTTPS and the Gateway API
+
+Labs 47 to 49 use the same free **kind** cluster in **GitHub Codespaces**. No AWS.
+
+| Lab | Topic | Time in class |
+|---|---|---|
+| [Lab 47](labs/lab-47-settings-and-secrets.md) | Settings and secrets: ConfigMap, Secret, what may live in Git, when a Pod sees a change | 35 minutes |
+| [Lab 48](labs/lab-48-a-database-that-remembers.md) | A database that remembers: PVC, PV, StorageClass, MySQL that survives a deleted Pod | 40 minutes |
+| [Lab 49](labs/lab-49-https-and-the-new-door.md) | HTTPS and the new door: certificates, the Gateway API, a canary by weight | 35 minutes |
+| [Homework 17](labs/homework-17.md) | A new password, a lost disk and four broken Pods | about 3 hours |
+
 ## Rules
 
 - **YAML uses spaces, never tabs.** Two spaces per level. One wrong space breaks the file.
@@ -168,6 +179,7 @@ Labs 44 to 46 use the same free **kind** cluster in **GitHub Codespaces**, creat
 - **AWS: never share your password, and never create access keys.** Use the console and CloudShell.
 - **AWS: clean up after every lab.** A forgotten server or load balancer costs money every hour.
 - **Terraform: never push `terraform.tfstate` or the `.terraform/` folder to GitHub.** The state holds IDs and secrets in plain text.
+- **Kubernetes: never push a Secret as YAML.** base64 is not encryption. Passwords stay in `*.env` files and certificates in `certs/`, both ignored by Git and by Docker.
 - **Docker: never put a password in a Dockerfile or in an image.** Passwords live in `.env` (ignored by Git and by `.dockerignore`); a Docker Hub token is used only with `docker login`.
 
 ## What is in this repository
@@ -177,9 +189,9 @@ Labs 44 to 46 use the same free **kind** cluster in **GitHub Codespaces**, creat
 | `app.py` | The shop app |
 | `config.py` | Store name, price and currency |
 | `.gitignore` | Keeps secrets, logs, the virtual environment and coverage files out of Git |
-| `labs/` | The instructions for Labs 7 to 46 and Homeworks 4 to 16 |
+| `labs/` | The instructions for Labs 7 to 49 and Homeworks 4 to 17 |
 | `tools/setup-terraform.sh` | Installs Terraform in AWS CloudShell (Lab 23, Step 1) |
 
 ## Submit in Google Classroom
 
-Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, Session 14 has 102 to 110, Session 15 has 111 to 119, and Session 16 has 120 to 128.
+Each lab says what to submit at its end. Questions are numbered across the course: Session 4 has Questions 12 to 20, Session 5 has 21 to 30, Session 6 has 31 to 39, Session 7 has 40 to 48, Session 8 has 49 to 56, Session 9 has 57 to 65, Session 10 has 66 to 74, Session 11 has 75 to 83, Session 12 has 84 to 92, Session 13 has 93 to 101, Session 14 has 102 to 110, Session 15 has 111 to 119, Session 16 has 120 to 128, and Session 17 has 129 to 137.
