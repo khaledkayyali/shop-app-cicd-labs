@@ -196,7 +196,7 @@ spec:
             - configMapRef:
                 name: shop-config      # every key becomes an environment variable
           env:
-            - name: APP_VERSION          # we play a new release: same image, another version number
+            - name: APP_VERSION          # we play a new release
               value: "4.0"
             - name: DB_USER
               valueFrom:
