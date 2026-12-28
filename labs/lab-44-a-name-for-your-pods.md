@@ -52,7 +52,7 @@ You need three files from Homework 15. If you have them, check the two `replicas
 `k8s/namespace.yaml`:
 
 ```yaml
-# Homework 15, Part B2: a namespace for everything that belongs to shop-app.
+# A namespace for everything that belongs to shop-app (the same as in Homework 15).
 apiVersion: v1
 kind: Namespace
 metadata:

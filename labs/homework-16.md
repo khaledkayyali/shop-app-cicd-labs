@@ -44,10 +44,11 @@ docker push <dockerhub-user>/shop-web:3.2
 ```
 
 2. Write `k8s/web-blue.yaml` and `k8s/web-green.yaml`, two Deployments made from `k8s/web-deployment.yaml`:
-   - names `shop-web-blue` and `shop-web-green`, **2** replicas each
-   - blue runs `shop-web:3.1`, green runs `shop-web:3.2`
-   - one more label, `color: blue` or `color: green`, in **three** places: the Deployment's labels, `matchLabels` and the template's labels
-   - keep `app: shop-web` everywhere
+
+    - names `shop-web-blue` and `shop-web-green`, **2** replicas each
+    - blue runs `shop-web:3.1`, green runs `shop-web:3.2`
+    - one more label, `color: blue` or `color: green`, in **three** places: the Deployment's labels, `matchLabels` and the template's labels
+    - keep `app: shop-web` everywhere
 
 3. Add `color: blue` to the `selector` in `k8s/web-service.yaml`. Then apply in this order and remove the old Deployment:
 
